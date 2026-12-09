@@ -1,6 +1,6 @@
 {
   "identifier": "default",
-  "description": "What the window may ask the app for. Without the event permission the shell's output never reaches the terminal tab.",
+  "description": "What the window may ask the app for: to listen for the app's events and stop listening. Without it the screen never hears an answer end, a shell close or a file dropped on the window.",
   "windows": ["main"],
-  "permissions": ["core:event:default", "core:webview:default", "core:window:default"]
+  "permissions": ["core:event:allow-listen", "core:event:allow-unlisten"]
 }

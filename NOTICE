@@ -9,10 +9,7 @@ This product bundles third-party components. Their versions, sizes and hashes ar
 listed in docs/VENDOR.md; the notices they ship with are kept below and in
 ui/LICENSES/.
 
-  mermaid 11.17.2 — ui/mermaid.min.js
-      MIT. Notice in ui/LICENSES/mermaid.txt
-
-  xterm.js — ui/xterm.js, ui/xterm-addon-fit.js, ui/xterm.css
+  xterm.js — ui/xterm.mjs, ui/xterm-addon-fit.mjs, ui/xterm.css
       MIT. Notice in ui/LICENSES/xterm.txt (xterm.css also carries its own header)
 
   vis-network 9.1.6 — ui/vis-network.min.js
